@@ -6,5 +6,4 @@ Detection/Identification, Response, Communication/Reporting, and Prevention.
 <h1>Skills Demonstrated</h1>
 Preparation, Identification, Containment/Isolation, Eradication, and Final Analysis and Recommendations.
 <h1>Final Report</h1>
-Incident Detection and Response Report - https://github.com/user-attachments/files/30209125/Incident.Detection.and.Response.pdf
-
+Incident Response Plan and Executive Summary - https://github.com/user-attachments/files/30242761/Incident.Detection.and.Response.pdf
